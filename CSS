@@ -1,0 +1,6 @@
+body {
+  background-image: url("fon.png");
+  background-size: cover;      /* главное здесь */
+  background-position: center;  /* чтобы в центре была самая важная часть */
+  background-repeat: no-repeat;
+}
